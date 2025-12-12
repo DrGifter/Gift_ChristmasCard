@@ -125,23 +125,25 @@ body {
 }
 
 .wish-box {
-font-family: 'Dancing Script', cursive;
-
+  font-family: "Mea Culpa", cursive;
+  font-weight: 400;
+  font-style: normal;
   position: absolute;
   bottom: 5%;
   left: 50%;
   transform: translateX(-50%);
   width: 85%;
   height: 70px;
-  padding: 8px 10px;
-  background: rgba(244, 220, 164, 0.9);
-  border-radius: 12px;
-  font-size: 15px;
-  border: 5px solid rgb(255, 63, 63);
-  color: #722f66;
+  padding: 5px;
+  background: rgba(14, 94, 45, 0.8); 
+  border: 5px solid #c40023;        
+  color: #fffdf4;                   
+  border-radius: 14px;
+  font-size: 17px;
   text-align: center;
-  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25);
 }
+
 
 .page .back {
   transform: rotateY(180deg);
